@@ -1,0 +1,12 @@
+D:\Utils\projet\STAGE_M1\Gym-management\backend\GymBackend\src\Gym.Core\bin\Debug\net9.0\Gym.Core.deps.json
+D:\Utils\projet\STAGE_M1\Gym-management\backend\GymBackend\src\Gym.Core\bin\Debug\net9.0\Gym.Core.dll
+D:\Utils\projet\STAGE_M1\Gym-management\backend\GymBackend\src\Gym.Core\bin\Debug\net9.0\Gym.Core.pdb
+D:\Utils\projet\STAGE_M1\Gym-management\backend\GymBackend\src\Gym.Core\obj\Debug\net9.0\Gym.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\Utils\projet\STAGE_M1\Gym-management\backend\GymBackend\src\Gym.Core\obj\Debug\net9.0\Gym.Core.AssemblyInfoInputs.cache
+D:\Utils\projet\STAGE_M1\Gym-management\backend\GymBackend\src\Gym.Core\obj\Debug\net9.0\Gym.Core.AssemblyInfo.cs
+D:\Utils\projet\STAGE_M1\Gym-management\backend\GymBackend\src\Gym.Core\obj\Debug\net9.0\Gym.Core.csproj.CoreCompileInputs.cache
+D:\Utils\projet\STAGE_M1\Gym-management\backend\GymBackend\src\Gym.Core\obj\Debug\net9.0\Gym.Core.sourcelink.json
+D:\Utils\projet\STAGE_M1\Gym-management\backend\GymBackend\src\Gym.Core\obj\Debug\net9.0\Gym.Core.dll
+D:\Utils\projet\STAGE_M1\Gym-management\backend\GymBackend\src\Gym.Core\obj\Debug\net9.0\refint\Gym.Core.dll
+D:\Utils\projet\STAGE_M1\Gym-management\backend\GymBackend\src\Gym.Core\obj\Debug\net9.0\Gym.Core.pdb
+D:\Utils\projet\STAGE_M1\Gym-management\backend\GymBackend\src\Gym.Core\obj\Debug\net9.0\ref\Gym.Core.dll

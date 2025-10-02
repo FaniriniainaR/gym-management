@@ -1,0 +1,87 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Utils\\projet\\STAGE_M1\\Gym-management\\backend\\GymBackend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C2A5164D-92BE-4747-8676-A31E4C0C6C07}|src\\Gym.Api\\Gym.Api.csproj|d:\\utils\\projet\\stage_m1\\gym-management\\backend\\gymbackend\\src\\gym.api\\controllers\\paymentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2A5164D-92BE-4747-8676-A31E4C0C6C07}|src\\Gym.Api\\Gym.Api.csproj|solutionrelative:src\\gym.api\\controllers\\paymentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23A898AF-DB4E-4020-98F1-0E231A7D3D0F}|src\\Gym.Infrastructure\\Gym.Infrastructure.csproj|d:\\utils\\projet\\stage_m1\\gym-management\\backend\\gymbackend\\src\\gym.infrastructure\\repositories\\subscriptionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23A898AF-DB4E-4020-98F1-0E231A7D3D0F}|src\\Gym.Infrastructure\\Gym.Infrastructure.csproj|solutionrelative:src\\gym.infrastructure\\repositories\\subscriptionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8C318B6-0EE9-41CC-9A23-95C08FEF5133}|src\\Gym.Application\\Gym.Application.csproj|d:\\utils\\projet\\stage_m1\\gym-management\\backend\\gymbackend\\src\\gym.application\\services\\checkinservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8C318B6-0EE9-41CC-9A23-95C08FEF5133}|src\\Gym.Application\\Gym.Application.csproj|solutionrelative:src\\gym.application\\services\\checkinservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2A5164D-92BE-4747-8676-A31E4C0C6C07}|src\\Gym.Api\\Gym.Api.csproj|d:\\utils\\projet\\stage_m1\\gym-management\\backend\\gymbackend\\src\\gym.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2A5164D-92BE-4747-8676-A31E4C0C6C07}|src\\Gym.Api\\Gym.Api.csproj|solutionrelative:src\\gym.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Utils\\projet\\STAGE_M1\\Gym-management\\backend\\GymBackend\\src\\Gym.Api\\Program.cs",
+              "RelativeDocumentMoniker": "src\\Gym.Api\\Program.cs",
+              "ToolTip": "D:\\Utils\\projet\\STAGE_M1\\Gym-management\\backend\\GymBackend\\src\\Gym.Api\\Program.cs",
+              "RelativeToolTip": "src\\Gym.Api\\Program.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAAADsAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T20:07:38.807Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SubscriptionRepository.cs",
+              "DocumentMoniker": "D:\\Utils\\projet\\STAGE_M1\\Gym-management\\backend\\GymBackend\\src\\Gym.Infrastructure\\Repositories\\SubscriptionRepository.cs",
+              "RelativeDocumentMoniker": "src\\Gym.Infrastructure\\Repositories\\SubscriptionRepository.cs",
+              "ToolTip": "D:\\Utils\\projet\\STAGE_M1\\Gym-management\\backend\\GymBackend\\src\\Gym.Infrastructure\\Repositories\\SubscriptionRepository.cs",
+              "RelativeToolTip": "src\\Gym.Infrastructure\\Repositories\\SubscriptionRepository.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAABUAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T20:27:12.765Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CheckinService.cs",
+              "DocumentMoniker": "D:\\Utils\\projet\\STAGE_M1\\Gym-management\\backend\\GymBackend\\src\\Gym.Application\\Services\\CheckinService.cs",
+              "RelativeDocumentMoniker": "src\\Gym.Application\\Services\\CheckinService.cs",
+              "ToolTip": "D:\\Utils\\projet\\STAGE_M1\\Gym-management\\backend\\GymBackend\\src\\Gym.Application\\Services\\CheckinService.cs",
+              "RelativeToolTip": "src\\Gym.Application\\Services\\CheckinService.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAADQAAABbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T20:08:56.414Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PaymentsController.cs",
+              "DocumentMoniker": "D:\\Utils\\projet\\STAGE_M1\\Gym-management\\backend\\GymBackend\\src\\Gym.Api\\Controllers\\PaymentsController.cs",
+              "RelativeDocumentMoniker": "src\\Gym.Api\\Controllers\\PaymentsController.cs",
+              "ToolTip": "D:\\Utils\\projet\\STAGE_M1\\Gym-management\\backend\\GymBackend\\src\\Gym.Api\\Controllers\\PaymentsController.cs",
+              "RelativeToolTip": "src\\Gym.Api\\Controllers\\PaymentsController.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAABAAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T19:52:26.307Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
